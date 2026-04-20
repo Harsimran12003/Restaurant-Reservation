@@ -1,0 +1,59 @@
+.rr-notfound {
+  display: grid;
+  place-items: center;
+  min-height: 55vh;
+}
+
+.rr-notfound__card {
+  width: 100%;
+  max-width: 680px;
+  padding: 2rem;
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.92);
+  border: 1px solid rgba(17, 24, 39, 0.08);
+  box-shadow: 0 24px 60px rgba(15, 23, 42, 0.10);
+}
+
+.rr-notfound__badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 30px;
+  padding: 0 0.7rem;
+  border-radius: 999px;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  background: rgba(239, 68, 68, 0.12);
+  color: #991b1b;
+  border: 1px solid rgba(239, 68, 68, 0.22);
+}
+
+.rr-notfound__title {
+  margin: 0.75rem 0 0.35rem;
+  font-size: 1.8rem;
+  letter-spacing: -0.02em;
+}
+
+.rr-notfound__text {
+  margin: 0.35rem 0 1.25rem;
+  color: #6b7280;
+  line-height: 1.6;
+}
+
+.rr-notfound__cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  padding: 0.75rem 1rem;
+  border-radius: 12px;
+  background: #111827;
+  color: #f9fafb;
+  font-weight: 700;
+  transition: transform 150ms ease, background 150ms ease;
+}
+
+.rr-notfound__cta:hover {
+  transform: translateY(-1px);
+  background: #0b1220;
+}

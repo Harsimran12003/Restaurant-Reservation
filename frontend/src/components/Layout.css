@@ -1,0 +1,13 @@
+.rr-app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.rr-main {
+  flex: 1;
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 8rem 1.5rem 4rem;
+}

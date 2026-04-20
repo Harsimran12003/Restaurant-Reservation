@@ -1,0 +1,136 @@
+/* TableCard Custom UI Styles */
+
+.table-card {
+  background: rgba(255, 255, 255, 0.95);
+  border: 1px solid rgba(17, 24, 39, 0.08);
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+  display: flex;
+  flex-direction: column;
+  transition: box-shadow 0.3s ease;
+}
+
+.table-card:hover {
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.12);
+}
+
+.table-card-image-box {
+  position: relative;
+  width: 100%;
+  height: 220px;
+  overflow: hidden;
+}
+
+.table-card-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.table-card:hover .table-card-image {
+  transform: scale(1.05);
+}
+
+.table-status-badge {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  padding: 0.4rem 1rem;
+  border-radius: 50px;
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  backdrop-filter: blur(8px);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+.table-status-badge.available {
+  background: rgba(16, 185, 129, 0.9); /* Emerald */
+  color: #ffffff;
+}
+
+.table-status-badge.reserved {
+  background: rgba(239, 68, 68, 0.9); /* Red */
+  color: #ffffff;
+}
+
+.table-card-content {
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.table-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 0.8rem;
+}
+
+.table-card-title {
+  margin: 0;
+  font-size: 1.3rem;
+  font-weight: 800;
+  color: #111827;
+  line-height: 1.2;
+}
+
+.table-capacity {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #f59e0b; /* Warm orange */
+  background: rgba(245, 158, 11, 0.1);
+  padding: 0.3rem 0.8rem;
+  border-radius: 50px;
+  white-space: nowrap;
+}
+
+.table-card-desc {
+  font-size: 0.95rem;
+  color: #6b7280;
+  line-height: 1.5;
+  margin: 0 0 1.5rem 0;
+  flex: 1; /* Pushes footer down */
+}
+
+.table-card-footer {
+  margin-top: auto;
+}
+
+.reserve-btn {
+  display: block;
+  text-align: center;
+  width: 100%;
+  padding: 0.9rem;
+  border-radius: 12px;
+  background: #111827; /* Dark */
+  color: #ffffff;
+  font-weight: 700;
+  text-decoration: none;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+  border: none;
+  cursor: pointer;
+}
+
+.reserve-btn:hover {
+  background: #f59e0b; /* Hover accent */
+  color: #111827;
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(245, 158, 11, 0.4);
+}
+
+.reserve-btn.unavailable {
+  background: #e5e7eb;
+  color: #9ca3af;
+  cursor: not-allowed;
+  box-shadow: none;
+}
+
+.reserve-btn.unavailable:hover {
+  transform: none;
+}

@@ -1,0 +1,128 @@
+.rr-home__hero {
+  padding: 1.5rem;
+  display: grid;
+  grid-template-columns: 1.25fr 0.75fr;
+  gap: 1.25rem;
+  overflow: hidden;
+  position: relative;
+}
+
+.rr-home__hero::before {
+  content: '';
+  position: absolute;
+  inset: -2px;
+  background: radial-gradient(800px 260px at 0% 0%, rgba(56, 189, 248, 0.18), transparent 55%),
+    radial-gradient(600px 240px at 100% 20%, rgba(167, 139, 250, 0.18), transparent 60%);
+  pointer-events: none;
+}
+
+.rr-home__heroText,
+.rr-home__heroPanel {
+  position: relative;
+  z-index: 1;
+}
+
+.rr-home__kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  font-size: 0.75rem;
+  color: rgba(17, 24, 39, 0.7);
+  background: rgba(17, 24, 39, 0.06);
+  border: 1px solid rgba(17, 24, 39, 0.08);
+  padding: 0.35rem 0.55rem;
+  border-radius: 999px;
+}
+
+.rr-home__title {
+  margin: 0.75rem 0 0.5rem;
+  font-size: 2.3rem;
+  line-height: 1.1;
+  letter-spacing: -0.03em;
+}
+
+.rr-home__subtitle {
+  margin: 0;
+  max-width: 60ch;
+  color: #6b7280;
+  line-height: 1.6;
+}
+
+.rr-home__actions {
+  margin-top: 1.25rem;
+  display: flex;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.rr-home__cta,
+.rr-home__ctaSecondary {
+  text-decoration: none;
+}
+
+.rr-home__heroPanel {
+  border-radius: 16px;
+  border: 1px solid rgba(17, 24, 39, 0.08);
+  background: rgba(17, 24, 39, 0.04);
+  padding: 1.25rem;
+  display: grid;
+  gap: 0.75rem;
+  align-content: start;
+}
+
+.rr-home__stat {
+  border-radius: 14px;
+  padding: 0.9rem 1rem;
+  background: rgba(255, 255, 255, 0.7);
+  border: 1px solid rgba(17, 24, 39, 0.06);
+}
+
+.rr-home__statValue {
+  font-weight: 900;
+  font-size: 1.2rem;
+  letter-spacing: -0.02em;
+}
+
+.rr-home__statLabel {
+  margin-top: 0.15rem;
+  color: #6b7280;
+}
+
+.rr-home__sectionHead {
+  margin: 2rem 0 0.9rem;
+}
+
+.rr-home__sectionTitle {
+  margin: 0;
+  font-size: 1.35rem;
+  letter-spacing: -0.02em;
+}
+
+.rr-home__sectionText {
+  margin: 0.25rem 0 0;
+  color: #6b7280;
+}
+
+.rr-home__grid {
+  display: grid;
+  gap: 1.5rem;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  align-items: stretch;
+}
+
+.rr-home__grid > * {
+  display: flex;
+}
+
+.rr-home__grid > * > div {
+  width: 100%;
+}
+
+@media (max-width: 860px) {
+  .rr-home__hero {
+    grid-template-columns: 1fr;
+  }
+}
